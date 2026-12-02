@@ -3,5 +3,6 @@
 
 @import "jekyll-theme-minimal";
 
-/* Hide the theme's "View My GitHub Profile" link */
-.view { display: none; }
+/* Hide the text under the name in the sidebar
+   (the description and the "View My GitHub Profile" link) */
+header p { display: none; }
