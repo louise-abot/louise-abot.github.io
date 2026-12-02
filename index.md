@@ -23,4 +23,4 @@ My research focuses on climate variability, with a particular interest in ocean 
   sheet–climate model.* Climate of the Past. 21.7: 1123-1142. [DOI](https://doi.org/10.5194/cp-21-1123-2025)
 - **Abot, Louise**, Christine Provost, and Léa Poli. (2023). *Recent convection decline in the
   Greenland Sea: Insights from the Mercator ocean system over 2008–2020.*
-  Journal of Geophysical Research: Oceans. 128.6. [DOI](https://doi.org/10.1029/2022JC019320) 
+  Journal of Geophysical Research: Oceans. 128.6. [DOI](https://doi.org/10.1029/2022JC019320).\\
