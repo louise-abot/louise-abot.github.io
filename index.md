@@ -6,6 +6,8 @@ My research focuses on climate variability, with a particular interest in ocean 
 📄 [CV](CV.pdf) · ✉️  [Email](mailto:louise.abot@lsce.ipsl.fr) · [Google Scholar](https://scholar.google.com/citations?user=nHLpVNgAAAAJ&hl=fr) · [Phd Manuscript](https://theses.fr/2025SORUS509)
 
 
+
+
 ## Publications
 
 - **Abot, Louise**. (2026). *Interaction entre la circulation océanique et les calottes polaires*
